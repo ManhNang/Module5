@@ -1,0 +1,8 @@
+{
+  "name": "typescript-shape",
+  "version": "1.0.0",
+  "description": "Bài tập, Tính tổng các số Fibonacci trong TypeScript",
+  "dependencies": {
+    "typescript": "^4.1.5"
+  }
+}

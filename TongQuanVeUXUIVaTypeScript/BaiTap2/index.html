@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      CodeGym Career - Trở thành Lập trình viên Full-Stack sau 5 tháng
+    </title>
+
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts Roboto (Chuẩn Material Design) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- MDBootstrap CSS -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/7.3.2/mdb.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Roboto", sans-serif;
+        background-color: #f8f9fa;
+        color: #212529;
+        scroll-behavior: smooth;
+      }
+
+      /* Tùy chỉnh tông màu chủ đạo xanh dương đậm chuyên nghiệp kết hợp cam điểm nhấn */
+      .bg-codegym-primary {
+        background: linear-gradient(
+          135deg,
+          #1a237e 0%,
+          #283593 60%,
+          #1565c0 100%
+        );
+      }
+
+      .text-codegym-orange {
+        color: #ff6d00;
+      }
+
+      .btn-codegym-cta {
+        background-color: #ff6d00;
+        color: #fff;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+      }
+
+      .btn-codegym-cta:hover {
+        background-color: #e65100;
+        color: #fff;
+      }
+
+      /* Hiệu ứng nổi khối (Material Elevation) khi di chuột vào Card */
+      .material-card {
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+        border-radius: 12px;
+        border: none;
+      }
+
+      .material-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
+      }
+
+      /* Icon tròn phong cách Material */
+      .icon-circle {
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.4rem;
+      }
+
+      /* Khối Stepper Lộ trình 5 bước */
+      .step-badge {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background-color: #1565c0;
+        color: white;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 12px;
+        box-shadow: 0 4px 10px rgba(21, 101, 192, 0.3);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. HEADER / NAVIGATION (Material Elevation Navbar) -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-3"
+    >
+      <div class="container">
+        <a
+          class="navbar-brand fw-bold text-primary d-flex align-items-center"
+          href="#"
+        >
+          <i class="fas fa-code fa-lg me-2 text-codegym-orange"></i>
+          <span>CODEGYM <span class="fw-normal text-dark">CAREER</span></span>
+        </a>
+
+        <button
+          data-mdb-collapse-init
+          class="navbar-toggler"
+          type="button"
+          data-mdb-target="#navbarCodeGym"
+          aria-controls="navbarCodeGym"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCodeGym">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-medium">
+            <li class="nav-item">
+              <a class="nav-link" href="#tong-quan">Tổng quan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gia-tri">Giá trị cốt lõi</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#lo-trinh">Lộ trình & Việc làm</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#khoa-hoc">Nội dung khóa học</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center">
+            <a
+              href="#dang-ky"
+              class="btn btn-codegym-cta btn-rounded shadow-2"
+              data-mdb-ripple-init
+            >
+              <i class="fas fa-paper-plane me-2"></i>Đăng ký tư vấn
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header class="bg-codegym-primary text-white py-5">
+      <div class="container py-4">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span
+              class="badge rounded-pill bg-warning text-dark px-3 py-2 mb-3 fw-bold"
+            >
+              <i class="fas fa-award me-1"></i> MÔ HÌNH CODING BOOTCAMP • CAM
+              KẾT VIỆC LÀM
+            </span>
+            <h1 class="display-5 fw-bold mb-4 lh-sm">
+              TRỞ THÀNH LẬP TRÌNH VIÊN FULL-STACK CHỈ SAU 5 THÁNG
+            </h1>
+            <p class="lead opacity-90 mb-4">
+              Chương trình đào tạo lập trình viên hiện đại, vững tay nghề dành
+              cho người bắt đầu từ con số 0, sinh viên CNTT, sinh viên ngành
+              khác và người muốn chuyển hướng theo đuổi nghề lập trình.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a
+                href="#dang-ky"
+                class="btn btn-codegym-cta btn-lg shadow-4"
+                data-mdb-ripple-init
+              >
+                Nhận tư vấn lộ trình ngay
+              </a>
+              <a
+                href="#tong-quan"
+                class="btn btn-outline-light btn-lg"
+                data-mdb-ripple-init
+              >
+                Tìm hiểu chương trình
+              </a>
+            </div>
+          </div>
+
+          <!-- Card tóm tắt nhanh bên phải Hero -->
+          <div class="col-lg-5">
+            <div class="card bg-white text-dark shadow-5 rounded-4 p-4">
+              <h5 class="fw-bold text-primary mb-3 border-bottom pb-2">
+                <i class="fas fa-bolt text-codegym-orange me-2"></i>Điểm nổi bật
+                chương trình
+              </h5>
+              <ul class="list-unstyled mb-0">
+                <li class="d-flex align-items-start mb-3">
+                  <i class="fas fa-check-circle text-success mt-1 me-3"></i>
+                  <div>
+                    <strong>Thời gian siêu tốc:</strong> 20 tuần (5 tháng) huấn
+                    luyện cường độ cao 70–90h/tuần.
+                  </div>
+                </li>
+                <li class="d-flex align-items-start mb-3">
+                  <i class="fas fa-check-circle text-success mt-1 me-3"></i>
+                  <div>
+                    <strong>Công nghệ thực chiến:</strong> JavaScript, Java,
+                    PHP, TypeScript, Scrum & Agile.
+                  </div>
+                </li>
+                <li class="d-flex align-items-start mb-3">
+                  <i class="fas fa-check-circle text-success mt-1 me-3"></i>
+                  <div>
+                    <strong>Cam kết bằng văn bản:</strong> Hoàn 100% học phí nếu
+                    không có việc làm trong 45 ngày sau tốt nghiệp.
+                  </div>
+                </li>
+                <li class="d-flex align-items-start">
+                  <i class="fas fa-check-circle text-success mt-1 me-3"></i>
+                  <div>
+                    <strong>Thu nhập khởi điểm:</strong> Trung bình 6 – 12
+                    triệu/tháng ngay khi ra trường.
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. TỔNG QUAN CHƯƠNG TRÌNH -->
+    <section id="tong-quan" class="py-5 bg-white">
+      <div class="container py-3">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h6 class="text-uppercase text-codegym-orange fw-bold mb-2">
+              Tổng quan chương trình
+            </h6>
+            <h2 class="fw-bold mb-3">Huấn luyện thực chiến từ con số 0</h2>
+            <p class="text-muted lh-lg">
+              Chương trình <strong>CodeGym Career</strong> cung cấp giải pháp
+              đào tạo lập trình viên chuyên nghiệp, huấn luyện thực chiến trong
+              thời gian ngắn, thực hành liên tục và cường độ cao.
+            </p>
+            <p class="text-muted lh-lg mb-4">
+              Học viên sẽ thành thạo các kỹ thuật lập trình với ngôn ngữ
+              <strong>JavaScript, Java, PHP và TypeScript</strong>, tham gia vào
+              các nhóm dự án theo mô hình <strong>Scrum</strong> và sử dụng các
+              kỹ thuật <strong>Agile</strong> thông dụng. Hoàn thành chương
+              trình, bạn có thể đảm nhận ngay vị trí lập trình viên Full-Stack
+              tại các doanh nghiệp.
+            </p>
+            <div class="d-flex gap-4">
+              <div>
+                <h3 class="fw-bold text-primary mb-0">20 Tuần</h3>
+                <small class="text-muted">Đào tạo tập trung</small>
+              </div>
+              <div class="vr"></div>
+              <div>
+                <h3 class="fw-bold text-primary mb-0">80%+</h3>
+                <small class="text-muted">Học viên trái ngành</small>
+              </div>
+              <div class="vr"></div>
+              <div>
+                <h3 class="fw-bold text-primary mb-0">100%</h3>
+                <small class="text-muted">Có việc trong 45 ngày</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="card shadow-3 rounded-4 overflow-hidden border-0">
+              <div class="ratio ratio-16x9">
+                <iframe
+                  src="https://www.youtube.com/embed/50a52s4-fH4"
+                  title="CodeGym - Hệ thống đào tạo lập trình hiện đại"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div
+                class="card-body bg-light py-2 px-3 d-flex justify-content-between align-items-center"
+              >
+                <small class="text-muted fw-medium"
+                  ><i class="fab fa-youtube text-danger me-1"></i> Hệ thống đào
+                  tạo lập trình hiện đại CodeGym</small
+                >
+                <span class="badge bg-primary">Video giới thiệu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. THÔNG TIN GIÁ TRỊ CỐT LÕI (6 Material Cards) -->
+    <section id="gia-tri" class="py-5">
+      <div class="container py-3">
+        <div class="text-center max-w-700 mx-auto mb-5">
+          <h6 class="text-uppercase text-codegym-orange fw-bold">
+            Tại sao chọn CodeGym Career?
+          </h6>
+          <h2 class="fw-bold">6 Giá trị tạo nên sự khác biệt sau 20 tuần</h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 material-card shadow-2-strong p-3">
+              <div class="card-body">
+                <div
+                  class="icon-circle bg-primary bg-opacity-10 text-primary mb-3"
+                >
+                  <i class="fas fa-briefcase"></i>
+                </div>
+                <h5 class="card-title fw-bold">
+                  Sự nghiệp bắt đầu ngay từ ngày đầu tiên
+                </h5>
+                <p class="card-text text-muted">
+                  Học viên giống như nhân viên tập sự tại CodeGym, tuân thủ kỷ
+                  luật và văn hóa doanh nghiệp để hình thành tác phong chuyên
+                  nghiệp suốt 20 tuần.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 material-card shadow-2-strong p-3">
+              <div class="card-body">
+                <div
+                  class="icon-circle bg-warning bg-opacity-10 text-warning mb-3"
+                >
+                  <i class="fas fa-fire"></i>
+                </div>
+                <h5 class="card-title fw-bold">
+                  Nhận tương ứng những gì bạn bỏ ra
+                </h5>
+                <p class="card-text text-muted">
+                  Kỳ vọng dành ít nhất 70h/tuần (học viên xuất sắc dành tới
+                  90h/tuần). Khó khăn nhất nhưng cũng là trải nghiệm đáng giá
+                  nhất để bứt phá nghề nghiệp.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 material-card shadow-2-strong p-3">
+              <div class="card-body">
+                <div
+                  class="icon-circle bg-success bg-opacity-10 text-success mb-3"
+                >
+                  <i class="fas fa-building"></i>
+                </div>
+                <h5 class="card-title fw-bold">
+                  Trải nghiệm doanh nghiệp thực tế
+                </h5>
+                <p class="card-text text-muted">
+                  Nội dung cô đọng theo yêu cầu tuyển dụng. Thường xuyên tham
+                  gia seminar, techtalk, company tour và phỏng vấn trực tiếp
+                  cuối khóa.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 material-card shadow-2-strong p-3">
+              <div class="card-body">
+                <div class="icon-circle bg-info bg-opacity-10 text-info mb-3">
+                  <i class="fas fa-laptop-code"></i>
+                </div>
+                <h5 class="card-title fw-bold">
+                  Thực chiến: Học thông qua làm
+                </h5>
+                <p class="card-text text-muted">
+                  Bắt đầu viết code ngay từ ngày đầu tiên. Làm sản phẩm thực tế
+                  với nhịp độ nhanh, thúc đẩy hợp tác qua lập trình cặp (Pair
+                  Programming).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 material-card shadow-2-strong p-3">
+              <div class="card-body">
+                <div
+                  class="icon-circle bg-danger bg-opacity-10 text-danger mb-3"
+                >
+                  <i class="fas fa-hands-helping"></i>
+                </div>
+                <h5 class="card-title fw-bold">Hỗ trợ tối đa 1-1</h5>
+                <p class="card-text text-muted">
+                  Đội ngũ giảng viên, tutor giàu kinh nghiệm theo sát liên tục
+                  giúp nâng cao chất lượng mã nguồn, đồng hành cho tới khi nhận
+                  việc.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 material-card shadow-2-strong p-3">
+              <div class="card-body">
+                <div
+                  class="icon-circle bg-secondary bg-opacity-10 text-secondary mb-3"
+                >
+                  <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h5 class="card-title fw-bold">Công nghệ giáo dục hiện đại</h5>
+                <p class="card-text text-muted">
+                  Áp dụng Project-based learning (Học qua dự án) và Flipped
+                  learning (Học tập đảo ngược), rèn kỹ năng tự học suốt đời.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LỘ TRÌNH & DỊCH VỤ VIỆC LÀM -->
+    <section id="lo-trinh" class="py-5 bg-white">
+      <div class="container py-3">
+        <div class="text-center mb-5">
+          <h6 class="text-uppercase text-codegym-orange fw-bold">
+            Lộ trình Coding Bootcamp
+          </h6>
+          <h2 class="fw-bold">Từ học tập đến nhận việc tại doanh nghiệp</h2>
+        </div>
+
+        <!-- 3 Trụ cột đào tạo & việc làm -->
+        <div class="row g-4 mb-5">
+          <div class="col-md-4">
+            <div class="p-4 border rounded-4 h-100 bg-light">
+              <h5 class="fw-bold text-primary">
+                <i class="fas fa-chart-line me-2"></i>1. Đánh giá năng lực liên
+                tục
+              </h5>
+              <p class="text-muted mb-0">
+                Đánh giá xuyên suốt quá trình học, cuối mỗi module và cuối
+                chương trình để phản hồi kịp thời và điều chỉnh lộ trình phù hợp
+                từng cá nhân.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-4 border rounded-4 h-100 bg-light">
+              <h5 class="fw-bold text-primary">
+                <i class="fas fa-users-cog me-2"></i>2. Dự án thực tế
+                Scrum/Agile
+              </h5>
+              <p class="text-muted mb-0">
+                2 tuần làm việc full-time xây dựng ứng dụng hoàn chỉnh theo nhóm
+                phát triển phần mềm chuẩn mô hình Scrum và quy trình Agile.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-4 border rounded-4 h-100 bg-light border-primary">
+              <h5 class="fw-bold text-codegym-orange">
+                <i class="fas fa-shield-alt me-2"></i>3. Cam kết hoàn 100% học
+                phí
+              </h5>
+              <p class="text-muted mb-0">
+                Tham gia tư vấn 1-1, workshop phỏng vấn, Hiring Day. Hoàn trả
+                100% học phí nếu không nhận được việc làm trong vòng 45 ngày sau
+                tốt nghiệp.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 Bước ứng tuyển nhận việc -->
+        <div
+          class="card shadow-2 rounded-4 p-4 bg-primary bg-opacity-10 border-0"
+        >
+          <h4 class="text-center fw-bold mb-4">
+            Quy trình 5 bước hỗ trợ ứng tuyển nhận việc
+          </h4>
+          <div class="row text-center g-3">
+            <div class="col-6 col-md">
+              <div class="step-badge">1</div>
+              <h6 class="fw-bold">Tinh chỉnh kỹ năng</h6>
+            </div>
+            <div class="col-6 col-md">
+              <div class="step-badge">2</div>
+              <h6 class="fw-bold">Xây dựng CV</h6>
+            </div>
+            <div class="col-6 col-md">
+              <div class="step-badge">3</div>
+              <h6 class="fw-bold">Hoàn tất hồ sơ</h6>
+            </div>
+            <div class="col-6 col-md">
+              <div class="step-badge">4</div>
+              <h6 class="fw-bold">Thuần thục phỏng vấn</h6>
+            </div>
+            <div class="col-12 col-md">
+              <div class="step-badge bg-success">5</div>
+              <h6 class="fw-bold text-success">Nhận việc</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. NỘI DUNG KHÓA HỌC (Tabs: CGC Java / CGC PHP) -->
+    <section id="khoa-hoc" class="py-5">
+      <div class="container py-3">
+        <div class="text-center mb-4">
+          <h6 class="text-uppercase text-codegym-orange fw-bold">
+            Chương trình đào tạo chi tiết
+          </h6>
+          <h2 class="fw-bold">Lựa chọn lộ trình chuyên sâu của bạn</h2>
+        </div>
+
+        <!-- Material Tabs -->
+        <ul
+          class="nav nav-pills mb-4 justify-content-center"
+          id="courseTabs"
+          role="tablist"
+        >
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link active fw-bold px-4"
+              id="java-tab"
+              data-mdb-pill-init
+              data-mdb-target="#java-content"
+              type="button"
+              role="tab"
+            >
+              <i class="fab fa-java me-2"></i>CGC JAVA FULL-STACK
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link fw-bold px-4"
+              id="php-tab"
+              data-mdb-pill-init
+              data-mdb-target="#php-content"
+              type="button"
+              role="tab"
+            >
+              <i class="fab fa-php me-2"></i>CGC PHP FULL-STACK
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content" id="courseTabsContent">
+          <!-- Tab Java -->
+          <div
+            class="tab-pane fade show active"
+            id="java-content"
+            role="tabpanel"
+          >
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="card h-100 shadow-2-strong rounded-4">
+                  <div class="card-header bg-primary text-white fw-bold">
+                    Giai đoạn 1: Nền tảng lập trình
+                  </div>
+                  <div class="card-body">
+                    <ul class="list-group list-group-light">
+                      <li class="list-group-item">
+                        Variables & Data types, Program Flow
+                      </li>
+                      <li class="list-group-item">
+                        Array, Object, Function & Debug
+                      </li>
+                      <li class="list-group-item">JavaScript & HTML Basic</li>
+                      <li class="list-group-item">
+                        Git Basic, Kanban & How to learn
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card h-100 shadow-2-strong rounded-4">
+                  <div class="card-header bg-primary text-white fw-bold">
+                    Giai đoạn 2: Chuyên sâu Java Web
+                  </div>
+                  <div class="card-body">
+                    <ul class="list-group list-group-light">
+                      <li class="list-group-item">
+                        Java Core & Lập trình hướng đối tượng (OOP)
+                      </li>
+                      <li class="list-group-item">
+                        Database & Spring MVC Framework
+                      </li>
+                      <li class="list-group-item">
+                        RESTful Web Services, Linux & UML
+                      </li>
+                      <li class="list-group-item">
+                        Coding Convention & Reading Skills
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card h-100 shadow-2-strong rounded-4">
+                  <div class="card-header bg-primary text-white fw-bold">
+                    Giai đoạn 3: Dự án & Nghề nghiệp
+                  </div>
+                  <div class="card-body">
+                    <ul class="list-group list-group-light">
+                      <li class="list-group-item">
+                        Dự án thực tế theo nhóm Scrum & Git teamwork
+                      </li>
+                      <li class="list-group-item">
+                        Algorithms, Design Pattern & Refactoring
+                      </li>
+                      <li class="list-group-item">OOAD, Testing & TDD</li>
+                      <li class="list-group-item">
+                        Portfolio building & Career Development
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab PHP -->
+          <div class="tab-pane fade" id="php-content" role="tabpanel">
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="card h-100 shadow-2-strong rounded-4">
+                  <div class="card-header bg-dark text-white fw-bold">
+                    Giai đoạn 1: Nền tảng lập trình
+                  </div>
+                  <div class="card-body">
+                    <ul class="list-group list-group-light">
+                      <li class="list-group-item">
+                        Variables & Data types, Program Flow
+                      </li>
+                      <li class="list-group-item">
+                        Array, Object, Function & Debug
+                      </li>
+                      <li class="list-group-item">
+                        JavaScript & HTML/CSS Basic
+                      </li>
+                      <li class="list-group-item">
+                        Git Basic & Phương pháp tự học
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card h-100 shadow-2-strong rounded-4">
+                  <div class="card-header bg-dark text-white fw-bold">
+                    Giai đoạn 2: Chuyên sâu PHP & Laravel
+                  </div>
+                  <div class="card-body">
+                    <ul class="list-group list-group-light">
+                      <li class="list-group-item">
+                        PHP Core & Lập trình hướng đối tượng (OOP)
+                      </li>
+                      <li class="list-group-item">
+                        Database MySQL & Laravel Framework
+                      </li>
+                      <li class="list-group-item">RESTful API, Linux & UML</li>
+                      <li class="list-group-item">
+                        Coding Convention & Kỹ năng tra cứu
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card h-100 shadow-2-strong rounded-4">
+                  <div class="card-header bg-dark text-white fw-bold">
+                    Giai đoạn 3: Dự án & Nghề nghiệp
+                  </div>
+                  <div class="card-body">
+                    <ul class="list-group list-group-light">
+                      <li class="list-group-item">
+                        Dự án thực tế theo nhóm Scrum & Git teamwork
+                      </li>
+                      <li class="list-group-item">
+                        Algorithms, Design Pattern & Refactoring
+                      </li>
+                      <li class="list-group-item">Testing & TDD</li>
+                      <li class="list-group-item">
+                        Xây dựng Portfolio & Kỹ năng làm việc
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. THỐNG KÊ VIỆC LÀM & BIỂU MẪU ĐĂNG KÝ (Material Form Controls) -->
+    <section id="dang-ky" class="py-5 bg-codegym-primary text-white">
+      <div class="container py-3">
+        <div class="row align-items-center g-5">
+          <!-- Cột trái: Thống kê & Hotline -->
+          <div class="col-lg-6">
+            <h6 class="text-uppercase text-warning fw-bold">
+              Học viên CodeGym đang làm ở đâu?
+            </h6>
+            <h2 class="fw-bold mb-4">
+              100% học viên có việc làm trong 45 ngày sau tốt nghiệp
+            </h2>
+            <p class="opacity-90 mb-4 lh-lg">
+              Mặc dù hơn
+              <strong>80% học viên không có kinh nghiệm lập trình</strong> trước
+              đó, nhưng sau khi hoàn thành chương trình CodeGym Career, 100% học
+              viên đều gia nhập các doanh nghiệp phần mềm với mức lương khởi
+              điểm trung bình từ <strong>6 – 12 triệu/tháng</strong>.
+            </p>
+
+            <div
+              class="p-4 rounded-4 bg-white bg-opacity-10 border border-light border-opacity-25"
+            >
+              <p class="mb-1 text-uppercase small fw-bold text-warning">
+                Bạn muốn học lập trình? Gọi ngay:
+              </p>
+              <a
+                href="tel:0989534458"
+                class="display-6 fw-bold text-white text-decoration-none"
+              >
+                <i class="fas fa-phone-alt me-2 text-warning"></i>098 953 44 58
+              </a>
+            </div>
+          </div>
+
+          <!-- Cột phải: Material Registration Form -->
+          <div class="col-lg-6">
+            <div class="card bg-white text-dark shadow-5 rounded-4 p-4 p-md-5">
+              <h3 class="fw-bold text-primary mb-2">
+                Nhận tư vấn CodeGym Career
+              </h3>
+              <p class="text-muted small mb-4">
+                Đăng ký nhận tài liệu chi tiết về chương trình đào tạo lập trình
+                viên chuyên nghiệp.
+              </p>
+
+              <form id="registerForm">
+                <!-- Họ và tên (Floating Label) -->
+                <div class="form-outline mb-4" data-mdb-input-init>
+                  <input
+                    type="text"
+                    id="fullName"
+                    class="form-control form-control-lg"
+                    required
+                  />
+                  <label class="form-label" for="fullName">Họ và tên *</label>
+                </div>
+
+                <!-- Điện thoại -->
+                <div class="form-outline mb-4" data-mdb-input-init>
+                  <input
+                    type="tel"
+                    id="phone"
+                    class="form-control form-control-lg"
+                    required
+                  />
+                  <label class="form-label" for="phone">Số điện thoại *</label>
+                </div>
+
+                <!-- Email -->
+                <div class="form-outline mb-4" data-mdb-input-init>
+                  <input
+                    type="email"
+                    id="email"
+                    class="form-control form-control-lg"
+                    required
+                  />
+                  <label class="form-label" for="email">Email *</label>
+                </div>
+
+                <!-- Tỉnh/Thành phố -->
+                <div class="form-outline mb-4" data-mdb-input-init>
+                  <input
+                    type="text"
+                    id="city"
+                    class="form-control form-control-lg"
+                    required
+                  />
+                  <label class="form-label" for="city"
+                    >Tỉnh/thành bạn đang học tập/làm việc *</label
+                  >
+                </div>
+
+                <!-- Đối tượng hiện tại -->
+                <div class="mb-4">
+                  <select
+                    class="form-select form-select-lg"
+                    aria-label="Hiện tại bạn đang là"
+                    required
+                  >
+                    <option value="" selected disabled>
+                      Hiện tại bạn đang là?
+                    </option>
+                    <option value="1">
+                      Học sinh THPT (hoặc vừa tốt nghiệp)
+                    </option>
+                    <option value="2">Sinh viên ngành IT</option>
+                    <option value="3">Sinh viên các ngành khác (Non-IT)</option>
+                    <option value="4">Người đi làm</option>
+                    <option value="5">Đang tìm việc</option>
+                  </select>
+                </div>
+
+                <!-- Captcha đơn giản -->
+                <div class="form-outline mb-4" data-mdb-input-init>
+                  <input
+                    type="number"
+                    id="captcha"
+                    class="form-control"
+                    required
+                  />
+                  <label class="form-label" for="captcha"
+                    >Xác nhận: 3 + 11 = ?</label
+                  >
+                </div>
+
+                <!-- Submit button với hiệu ứng Ripple -->
+                <button
+                  type="submit"
+                  class="btn btn-codegym-cta btn-lg w-100 shadow-3"
+                  data-mdb-ripple-init
+                >
+                  <i class="fas fa-paper-plane me-2"></i>GỬI NGAY
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <h5 class="fw-bold text-uppercase mb-3">
+              <i class="fas fa-code text-codegym-orange me-2"></i>CodeGym Việt
+              Nam
+            </h5>
+            <p class="small text-white-50 mb-2">
+              <i class="fas fa-map-marker-alt me-2 text-warning"></i>
+              <strong>Hà Nội:</strong> Số 23, Lô TT01, KĐT Mon City, Từ Liêm.
+            </p>
+            <p class="small text-white-50 mb-2">
+              <i class="fas fa-map-marker-alt me-2 text-warning"></i>
+              <strong>Đà Nẵng:</strong> 295 Nguyễn Tất Thành, Hải Châu.
+            </p>
+            <p class="small text-white-50 mb-2">
+              <i class="fas fa-phone me-2 text-warning"></i>
+              <strong>Hotline:</strong> 0989 534 458
+            </p>
+            <p class="small text-white-50">
+              <i class="fas fa-envelope me-2 text-warning"></i>
+              <strong>Email:</strong> info@codegym.vn
+            </p>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <h6 class="text-uppercase fw-bold mb-3">Tài nguyên</h6>
+            <ul class="list-unstyled small">
+              <li class="mb-2">
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >Tài liệu tải về</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >Blog chia sẻ kiến thức</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >Cho người mới bắt đầu</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >Blog của Học viên</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-lg-4">
+            <h6 class="text-uppercase fw-bold mb-3">Về CodeGym & Kết nối</h6>
+            <ul class="list-unstyled small mb-3">
+              <li class="mb-2">
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >Tại sao nên chọn CodeGym?</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-white-50 text-decoration-none"
+                  >Đối tác tuyển dụng</a
+                >
+              </li>
+            </ul>
+            <!-- Social Buttons -->
+            <div class="d-flex gap-2">
+              <a
+                class="btn btn-outline-light btn-floating"
+                href="#"
+                role="button"
+                data-mdb-ripple-init
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                class="btn btn-outline-light btn-floating"
+                href="#"
+                role="button"
+                data-mdb-ripple-init
+              >
+                <i class="fab fa-youtube"></i>
+              </a>
+              <a
+                class="btn btn-outline-light btn-floating"
+                href="#"
+                role="button"
+                data-mdb-ripple-init
+              >
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a
+                class="btn btn-outline-light btn-floating"
+                href="#"
+                role="button"
+                data-mdb-ripple-init
+              >
+                <i class="fab fa-tiktok"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="my-4 border-secondary" />
+
+        <div class="text-center small text-white-50">
+          Công ty CP CodeGym Việt Nam - MST: 010 810 4526 • Đ/c: Căn hộ TT01.23
+          dự án Hải Đăng City, phường Từ Liêm, thành phố Hà Nội.
+        </div>
+      </div>
+    </footer>
+
+    <!-- MDBootstrap JS -->
+    <script
+      type="text/javascript"
+      src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/7.3.2/mdb.umd.min.js"
+    ></script>
+
+    <!-- Script xử lý kiểm tra Form đăng ký -->
+    <script>
+      document
+        .getElementById("registerForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const captchaValue = document.getElementById("captcha").value;
+          if (parseInt(captchaValue, 10) !== 14) {
+            alert("Kết quả phép tính 3 + 11 chưa chính xác. Vui lòng nhập 14!");
+            return;
+          }
+          alert(
+            "Đăng ký nhận tư vấn CodeGym Career thành công! Chúng tôi sẽ liên hệ với bạn sớm nhất.",
+          );
+          this.reset();
+        });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "typescript-control-flow-and-loop",
+  "version": "1.0.0",
+  "description": "Bài thực hành câu lệnh điều kiện và vòng lặp trong TypeScript",
+  "dependencies": {
+    "typescript": "^4.1.5"
+  }
+}
