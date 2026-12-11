@@ -1,0 +1,57 @@
+.container {
+  max-width: 650px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+.form-group label {
+  display: inline-block;
+  width: 70px;
+  font-weight: bold;
+}
+
+.form-group input {
+  padding: 6px 10px;
+  width: 250px;
+}
+
+.error-msg {
+  color: red;
+  margin-bottom: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #4CAF50;
+  color: white;
+}
+
+/* Màu nền xen kẽ cho các hàng theo yêu cầu đề bài */
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+  margin-right: 6px;
+}
