@@ -1,0 +1,49 @@
+.app-wrapper {
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  font-family: sans-serif;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 360px;
+}
+
+.custom-input {
+  padding-bottom: 14px;
+}
+
+.custom-input label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.custom-input input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.custom-input-error label {
+  color: red;
+}
+
+.custom-input-error input {
+  border: 2px solid red;
+  outline: none;
+}
+
+.error {
+  color: red;
+  font-size: 0.85rem;
+  margin: 4px 0 0;
+}
+
+button[type="submit"] {
+  padding: 8px 16px;
+  cursor: pointer;
+}

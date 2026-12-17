@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container căn giữa, tạo shadow và bo góc */
+.app-container {
+    max-width: 480px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+h2 {
+    color: #34495e;
+    margin-bottom: 1.2rem;
+    margin-top: 0;
+}
+
+/* Dropdown select box */
+select {
+    width: 100%;
+    padding: 12px 18px;
+    font-size: 1.05rem;
+    border: 2px solid #2980b9;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #ffffff;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    font-family: inherit;
+}
+
+select:hover, select:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.3);
+    outline: none;
+}
+
+/* Nhãn hiển thị kết quả sản phẩm */
+.product-info {
+    margin-top: 25px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
