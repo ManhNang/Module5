@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Tommy",
+      "birthday": "1990"
+    },
+    {
+      "id": "2",
+      "name": "Jennie",
+      "birthday": "1995"
+    },
+    {
+      "id": "3",
+      "name": "Cấn Tuấn Anh",
+      "birthday": "2001"
+    }
+  ],
+  "articles": [
+    {
+      "id": "101",
+      "title": "Hướng dẫn học ReactJS",
+      "userId": "1"
+    },
+    {
+      "id": "102",
+      "title": "Sử dụng Axios hiệu quả",
+      "userId": "1"
+    },
+    {
+      "id": "103",
+      "title": "Tìm hiểu về Vite",
+      "userId": "2"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Tommy"
+    }
+  ],
+  "articles": [
+    {
+      "id": "1",
+      "title": "Yeu em rat nhieu",
+      "user_id": "1"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

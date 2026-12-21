@@ -1,0 +1,12 @@
+{
+  "contacts": [
+    {
+      "name": "Nguyen Van A",
+      "email": "vana@example.com",
+      "phone": "0901234567",
+      "image": "https://v2.convertapi.com/d/extqij92y7jxu0b57ytvei79kd7jzr36",
+      "id": "1"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
